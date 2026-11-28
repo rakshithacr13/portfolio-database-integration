@@ -155,4 +155,4 @@ The CRUD operations were tested using Postman.
 
 ---
 
-*This project demonstrates practical learning in database integration, backend development, and CRUD operations as part of the Full Stack Development internship track.*
+
